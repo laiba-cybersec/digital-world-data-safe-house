@@ -5,18 +5,6 @@ An integrated Governance, Risk, and Compliance (GRC) capstone project modeling a
 ## Executive Summary
 Digital World Data Safe House delivers encrypted backups, controlled document archiving, and auditable recovery workflows for small and medium organizations. The program enforces clear scope boundaries, segregation of duties, risk-based controls, disciplined change management, and verifiable corrective actions.
 
-
-
-```text
-[ISO 9001: Quality & Audits] ----+
-                                   +--> [Digital World Data Safe House] --> [SLA Trust, Fewer Outages, Audit Readiness]
-[ISO 27001: Security & IAM] -----+
-
-
-
-
-
-
 ## 1. Scope & Context
 Client onboarding, scheduled backup verification, access-request reviews, nonconformity/incident logging, and quarterly management reviews operate inside the controlled boundary. Hardware manufacturing, sovereign cloud ownership, and legal representation remain outside scope.
 
