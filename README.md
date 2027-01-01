@@ -75,14 +75,15 @@ flowchart TB
     RR --> AUD
     AUD --> MR
 
-
-## 6. ISO 9001, ISO 27001 & Project Value Chart
-
-```mermaid
 flowchart LR
     Q9["ISO 9001<br/>Quality, SOPs & Audits"] --> P["Digital World<br/>Data Safe House"]
     S27["ISO 27001<br/>Security, IAM & Drills"] --> P
-P --> V["Project Value<br/>Fewer Outages, Traceable Proof,<br/>SLA Trust & Fast Audits"
+    P --> V["Project Value<br/>Fewer Outages, Traceable Proof,<br/>SLA Trust & Fast Audits"]
+
+
+
+
+
 
 Dimension,Value Delivered
 Operational Reliability,"Fewer silent backup failures and faster, verified recovery"
