@@ -44,11 +44,12 @@ Every change progresses through four gates—request with rollback plan, securit
 | **Verification** | Confirm healthy recovery post-change | Health check + backup log | Operations |
 | **Audit Closure** | Prove sustained effectiveness | Corrective action closure record | Internal Auditor |
 
-Dimension,Value Delivered
-Operational Reliability,"Fewer silent backup failures and faster, verified recovery"
-Access Discipline,Reduced unauthorized or stale-account exposure
-Audit Readiness,"Clear ownership, versioned records, and closed corrective actions"
 
+| Dimension | Value Delivered |
+| :--- | :--- |
+| **Operational Reliability** | Fewer silent backup failures and faster, verified recovery |
+| **Access Discipline** | Reduced unauthorized or stale-account exposure |
+| **Audit Readiness** | Clear ownership, versioned records, and closed corrective actions |
 
 
 
