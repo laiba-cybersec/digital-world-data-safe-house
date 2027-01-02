@@ -1,6 +1,6 @@
 # Digital World Data Safe House
 
-An integrated Governance, Risk, and Compliance (GRC) capstone project modeling a Quality Management System (ISO 9001 aligned) and Information Security Management System (ISO 27001 aligned) for **Digital World Data Safe House**—an SME and community encrypted-backup and document-vault service.
+An integrated Governance, Risk, and Compliance (GRC) capstone project modeling a Quality Management System (ISO 9001 aligned) and Information Security Management System (ISO/IEC 27001 aligned) for **Digital World Data Safe House**—an SME and community encrypted-backup and document-vault service.
 
 ## Executive Summary
 Digital World Data Safe House delivers encrypted backups, controlled document archiving, and auditable recovery workflows for small and medium organizations. The program enforces clear scope boundaries, segregation of duties, risk-based controls, disciplined change management, and verifiable corrective actions.
@@ -54,7 +54,10 @@ Every change progresses through four gates—request with rollback plan, securit
 | **Audit Readiness** | Clear ownership, versioned records, and closed corrective actions |
 
 
-
+## Evidence & Authorship
+- Simulated SME capstone designed by [laiba-cybersec]
+- Aligned with ISO/IEC 27001:2022 concepts ([SkillFront Certificate #48943322112559].
+- Planned artifacts: `docs/risk-register.csv`, `policies/offboarding-checklist.md`, and restore-drill logs.
 
 
 
